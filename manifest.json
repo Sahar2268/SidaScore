@@ -1,0 +1,14 @@
+
+{
+  "manifest_version": 2,
+  "name": "SidaScore",
+  "version": "1.0",
+  "description": "افزونه مرورگر برای تحلیل نمرات سیدا | توسعه‌دهنده: سحر مهدیان",
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "permissions": ["activeTab"],
+  "browser_action": {
+    "default_title": "SidaScore"
+  }
+}
